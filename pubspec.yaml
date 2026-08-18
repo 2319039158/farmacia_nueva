@@ -1,0 +1,34 @@
+name: farmacia_nueva
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.5.0
+  firebase_core: ^3.10.1
+  cloud_firestore: ^5.6.2
+  google_sign_in: ^6.2.1
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter_icons:
+  image_path: "assets/images/logofarmacia.jpg"
+  android: true
+  ios: true
+
+flutter:
+  uses-material-design: true
+
+  # Ruta exacta hacia tu imagen
+  assets:
+    - assets/images/logofarmacia.jpg
